@@ -50,7 +50,7 @@ export default function LandscapingPage() {
             title="Transform Your Outdoor Space"
             description="Professional landscaping design, installation, and maintenance services. From lush gardens to stunning hardscapes, we bring your vision to life."
             buttons={[
-              { text: "Get Free Estimate", href: "#contact" },
+              { text: "reach out to us", href: "#contact" },
               { text: "Our Services", href: "#services" },
             ]}
             buttonAnimation="slide-up"
